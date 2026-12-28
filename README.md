@@ -59,23 +59,9 @@ I'm an aspiring **AI Engineer** passionate about Artificial Intelligence, Machin
 
 ### 1. Rootly AI Production Agent 🤖
 
-An AI-powered production incident investigation and remediation agent designed to analyze software incidents, investigate failures, generate code patches and verify proposed fixes safely.
-
-Backend: Python 3.11, FastAPI, Pydantic v2
-
-AI Models: Google Gemini, Groq
-
-RAG & Memory: Sentence Transformers, PostgreSQL, pgvector, PostgreSQL Full-Text Search
-
-Agent Architecture: Custom persistent state machine, incident investigation and tool orchestration
-
-Reliability: Docker-based isolated verification, Pytest and failure simulation
-
-Integrations: Incident webhooks with event deduplication
-
-Patch Management: Patch generation, approval/rejection workflows, audit tracking and staging
-
-Dashboard: API-connected frontend using JavaScript and Vite
+An AI-powered agent that investigates production incidents, identifies software failures, and generates potential code fixes.
+Uses LLMs and RAG-based memory to analyze incidents and assist with intelligent troubleshooting.
+Features human-approved patch management and isolated Docker-based verification for safer remediation
 
 Key Features:
 
