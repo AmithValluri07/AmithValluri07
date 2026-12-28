@@ -65,17 +65,12 @@ Features human-approved patch management and isolated Docker-based verification 
 
 Key Features:
 
-AI-driven production incident analysis.
-
-Retrieval-augmented incident memory.
-
-Gemini primary model with Groq fallback.
-
-Safe patch generation and human approval.
-
-Isolated Docker-based patch verification.
-
-Production reliability and automated testing workflows.
+- AI-driven production incident analysis.
+- Retrieval-augmented incident memory.
+- Gemini primary model with Groq fallback.
+- Safe patch generation and human approval.
+- Isolated Docker-based patch verification.
+- Production reliability and automated testing workflows.
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/AmithValluri07/rootly-ai-production-agent)
 
