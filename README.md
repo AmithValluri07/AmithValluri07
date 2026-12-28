@@ -65,7 +65,7 @@ An AI-powered agent that investigates production incidents, identifies software 
 Uses LLMs and RAG-based memory to analyze incidents and assist with intelligent troubleshooting.
 Features human-approved patch management and isolated Docker-based verification for safer remediation
 
-Key Features:
+**Key Features:**
 
 - AI-driven production incident analysis.
 - Retrieval-augmented incident memory.
