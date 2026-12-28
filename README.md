@@ -59,6 +59,10 @@ I'm an aspiring **AI Engineer** passionate about Artificial Intelligence, Machin
 
 ### 1. Rootly AI Production Agent 🤖
 
+### Incident Resolution Dashboard
+
+![Rootly AI Incident Resolution](./assets/Rootly%20AI%20Incident%20Resolution%20Dashboard.png)
+
 An AI-powered agent that investigates production incidents, identifies software failures, and generates potential code fixes.
 Uses LLMs and RAG-based memory to analyze incidents and assist with intelligent troubleshooting.
 Features human-approved patch management and isolated Docker-based verification for safer remediation
