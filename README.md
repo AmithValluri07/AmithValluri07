@@ -57,7 +57,43 @@ I'm an aspiring **AI Engineer** passionate about Artificial Intelligence, Machin
 
 ## 🚀 Featured Projects
 
-### 1. Quantum ANN for Medical Image Compression
+### 1. Rootly AI Production Agent 🤖
+
+An AI-powered production incident investigation and remediation agent designed to analyze software incidents, investigate failures, generate code patches and verify proposed fixes safely.
+
+Backend: Python 3.11, FastAPI, Pydantic v2
+
+AI Models: Google Gemini, Groq
+
+RAG & Memory: Sentence Transformers, PostgreSQL, pgvector, PostgreSQL Full-Text Search
+
+Agent Architecture: Custom persistent state machine, incident investigation and tool orchestration
+
+Reliability: Docker-based isolated verification, Pytest and failure simulation
+
+Integrations: Incident webhooks with event deduplication
+
+Patch Management: Patch generation, approval/rejection workflows, audit tracking and staging
+
+Dashboard: API-connected frontend using JavaScript and Vite
+
+Key Features:
+
+AI-driven production incident analysis.
+
+Retrieval-augmented incident memory.
+
+Gemini primary model with Groq fallback.
+
+Safe patch generation and human approval.
+
+Isolated Docker-based patch verification.
+
+Production reliability and automated testing workflows.
+
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/AmithValluri07/rootly-ai-production-agent)
+
+### 2. Quantum ANN for Medical Image Compression
 Quantum computing principles and Artificial Neural Networks for medical image compression.
 
 - Python, Flask, Qiskit, CNN, SQLite
@@ -66,7 +102,7 @@ Quantum computing principles and Artificial Neural Networks for medical image co
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/AmithValluri07/Quantum-ANN-for-medical-image-compression)
 
-### 2. Smart Traffic AI
+### 3. Smart Traffic AI
 An AI-based traffic monitoring and optimization project using computer vision.
 
 - Python, YOLOv5, OpenCV, Pandas, Power BI
@@ -74,14 +110,14 @@ An AI-based traffic monitoring and optimization project using computer vision.
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/AmithValluri07/smart_traffic_ai)
 
-### 3. SimpleBank
+### 4. SimpleBank
 A Python-based banking application with account and transaction management.
 
 - Python, MySQL
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/AmithValluri07/SimpleBank)
 
-### 4. Coaching Institute Fee Portal
+### 5. Coaching Institute Fee Portal
 A fee management and parent portal application for coaching institutes.
 
 - Flask, Supabase, PostgreSQL, HTML, CSS, JavaScript
